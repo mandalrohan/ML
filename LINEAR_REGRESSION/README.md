@@ -1,0 +1,1 @@
+I have used Python to perform linear regression on a dataset. First, I plotted the given data points using a scatter plot. Then, I calculated the slope and intercept using the linear regression formula. After that, I used these values to create a straight line that best fits the data points. I also displayed the graph and saved it as an image to see the result.
