@@ -1,0 +1,1 @@
+This repository contains Python implementations and visualizations of different topics covered in the Machine Learning subject of the 6th semester. Each topic has its own folder containing the Python code, visualizations, and a separate README file with its description and details. Please refer to the respective folders for more information about each topic.
